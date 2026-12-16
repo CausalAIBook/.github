@@ -16,11 +16,13 @@
 &nbsp;
 [![arXiv](https://img.shields.io/badge/arXiv-2403.02467-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://doi.org/10.48550/arXiv.2403.02467)
 &nbsp;
-[![Labs](https://img.shields.io/badge/Interactive_Labs-Open-00A99D?style=for-the-badge&logo=jupyter&logoColor=white)](https://causalml-book.org/labs)
+[![Labs](https://img.shields.io/badge/Interactive_Labs-Open-00A99D?style=for-the-badge&logo=jupyter&logoColor=white)](https://causalml-book.org/labs/)
 
 <br>
 
 [![Notebooks](https://img.shields.io/badge/Notebooks_Repo-MetricsMLNotebooks-181717?style=flat-square&logo=github)](https://github.com/CausalAIBook/MetricsMLNotebooks)
+&nbsp;
+[![Revision](https://img.shields.io/badge/Latest_book_revision-May_3%2C_2026-ffc501?style=flat-square)](https://causalml-book.org/chapters/CausalML_book_2022.pdf)
 
 ---
 
@@ -47,7 +49,7 @@
 
 This book bridges the gap between **machine learning** and **causal inference**, providing rigorous methods for answering causal questions using modern ML tools. Topics span predictive inference, causal identification, double/debiased machine learning, heterogeneous treatment effects, instrumental variables, difference-in-differences, regression discontinuity, and more.
 
-> **Read the full book and download individual chapters at [CausalML-Book.org](https://causalml-book.org)**
+> **Read the [full book PDF](https://causalml-book.org/chapters/CausalML_book_2022.pdf) (latest book revision: May 3, 2026) and download individual chapters at [CausalML-Book.org](https://causalml-book.org)**
 
 ---
 
@@ -97,7 +99,7 @@ All chapters are available for free at **[causalml-book.org](https://causalml-bo
 
 All labs run directly in **Google Colab** — no local setup required.
 
-[![Browse All Labs](https://img.shields.io/badge/Browse_All_Labs-CausalML--Book.org%2Flabs-0a1f6f?style=for-the-badge&logo=google-chrome&logoColor=white)](https://causalml-book.org/labs)
+[![Browse All Labs](https://img.shields.io/badge/Browse_All_Labs-CausalML--Book.org%2Flabs-0a1f6f?style=for-the-badge&logo=google-chrome&logoColor=white)](https://causalml-book.org/labs/)
 &nbsp;
 [![Notebooks Repo](https://img.shields.io/badge/Source_Code-MetricsMLNotebooks-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CausalAIBook/MetricsMLNotebooks)
 
@@ -160,7 +162,7 @@ Available in **Python** and **R**
 </details>
 
 <details>
-<summary>&ensp;<b>Ch 6–7 &mdash; DAGs & Structural Equations</b></summary>
+<summary>&ensp;<b>Ch 6–7 & 11 &mdash; DAGs & Structural Equations</b></summary>
 <br>
 
 | Lab | Python | R |
@@ -221,15 +223,16 @@ Available in **Python** and **R**
 </details>
 
 <details>
-<summary>&ensp;<b>Ch 14–16 &mdash; Heterogeneous Effects & Diff-in-Diff</b></summary>
+<summary>&ensp;<b>Ch 14–17 &mdash; Heterogeneous Effects, Diff-in-Diff & Regression Discontinuity</b></summary>
 <br>
 
 | Lab | Python | R |
 |-----|:------:|:-:|
 | CATE Estimation with Causal Forests | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CausalAIBook/MetricsMLNotebooks/blob/main/T/CATE-estimation.ipynb) | &mdash; |
-| CATE Inference: Best Linear Predictors | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CausalAIBook/MetricsMLNotebooks/blob/main/T/CATE-inference.ipynb) | &mdash; |
-| Conditional Average Treatment Effects | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CausalAIBook/MetricsMLNotebooks/blob/main/T/dml-for-conditional-average-treatment-effect.irnb) | &mdash; |
+| CATE Inference: Welfare and 401(k) Experiments | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CausalAIBook/MetricsMLNotebooks/blob/main/T/CATE-inference.ipynb) | &mdash; |
+| CATE Inference: Best Linear Predictors for 401(k) | &mdash; | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CausalAIBook/MetricsMLNotebooks/blob/main/T/dml-for-conditional-average-treatment-effect.irnb) |
 | Difference-in-Differences: Minimum Wage | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CausalAIBook/MetricsMLNotebooks/blob/main/T/T-3%20Diff-in-Diff%20Minimum%20Wage%20Example.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CausalAIBook/MetricsMLNotebooks/blob/main/T/T-3%20Diff-in-Diff%20Minimum%20Wage%20Example.irnb) |
+| Regression Discontinuity on Progresa Data | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CausalAIBook/MetricsMLNotebooks/blob/main/T/T_4_Regression_Discontinuity_on_Progresa_Data.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CausalAIBook/MetricsMLNotebooks/blob/main/T/T_4_Regression_Discontinuity_on_Progresa_Data.irnb) |
 
 </details>
 
@@ -244,7 +247,7 @@ Companion open-source implementations for the methods covered in the book.
 <td align="center" width="33%">
 
 <a href="https://docs.doubleml.org/stable/">
-  <img src="https://docs.doubleml.org/dev/logo.png" alt="DoubleML" width="160"><br>
+  <img src="https://causalml-book.org/assets/doubleml-logo.png" alt="DoubleML" width="160"><br>
   <b>DoubleML</b>
 </a>
 
@@ -258,7 +261,7 @@ Double/Debiased ML in Python & R
 <td align="center" width="33%">
 
 <a href="https://econml.azurewebsites.net/">
-  <img src="https://econml.azurewebsites.net/_static/econml-logo-inverse.png" alt="EconML" width="160"><br>
+  <img src="https://causalml-book.org/assets/econml-logo.png" alt="EconML" width="160"><br>
   <b>EconML</b>
 </a>
 
@@ -276,7 +279,7 @@ Heterogeneous Treatment Effects
 
 <br>
 
-Regularized Regression & DML for Stata
+Regularized Regression & DML for Stata & R
 
 [![Stata ML](https://img.shields.io/badge/Docs-statalasso-blue?style=flat-square)](https://statalasso.github.io/)
 [![ddml R](https://img.shields.io/badge/ddml-R_Package-blue?style=flat-square)](https://thomaswiemann.com/ddml/)
@@ -329,10 +332,14 @@ Double ML, Causal Forests, Meta-Learners, IV methods. Part of [PyWhy](https://ww
 
 [![Website](https://img.shields.io/badge/Website-CausalML--Book.org-0a1f6f?style=flat-square&logo=google-chrome&logoColor=white)](https://causalml-book.org)
 &ensp;
-[![Labs](https://img.shields.io/badge/Labs-Interactive_Notebooks-00A99D?style=flat-square&logo=jupyter&logoColor=white)](https://causalml-book.org/labs)
+[![Labs](https://img.shields.io/badge/Labs-Interactive_Notebooks-00A99D?style=flat-square&logo=jupyter&logoColor=white)](https://causalml-book.org/labs/)
 &ensp;
 [![Notebooks](https://img.shields.io/badge/GitHub-MetricsMLNotebooks-181717?style=flat-square&logo=github)](https://github.com/CausalAIBook/MetricsMLNotebooks)
 &ensp;
 [![arXiv](https://img.shields.io/badge/arXiv-2403.02467-b31b1b?style=flat-square&logo=arxiv)](https://doi.org/10.48550/arXiv.2403.02467)
+
+<br><br>
+
+<sub>&copy; 2027 CausalMLBook &middot; CausalML-Book.org &middot; All rights reserved</sub>
 
 </div>
